@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Website proposal for Hong Kong</title>
+<style>
+/*FONTS*/
+:root{color-scheme:light;--red:#b01220;--deep:#7d0a17;--jade:#0c5c50;--yel:#ffd257;--ink:#2a0d10}
+*{box-sizing:border-box;min-width:0}body{margin:0;color:var(--ink);background:#fff;font:18px/1.55 Mukta,"Nirmala UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Dela Gothic One",Mukta,"Nirmala UI",sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+:lang(hi) h1,:lang(hi) h2{font-family:Mukta,"Nirmala UI",sans-serif;font-weight:800;line-height:1.25}
+h1{font-size:clamp(33px,4.6vw,52px)}h2{font-size:clamp(27px,3.4vw,40px);margin-bottom:26px}h3{margin:0;font-size:20px;line-height:1.3}p{margin:0}
+.b{padding:clamp(40px,6vw,76px) max(5vw,16px,calc((100vw - 1140px)/2))}
+.red{background:var(--red);color:#fff}.jade{background:var(--jade);color:#fff}.yel{background:var(--yel)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:36px}
+button{font:inherit;font-weight:700;border:0;border-radius:6px;min-height:50px;padding:8px 24px;background:var(--yel);color:var(--ink);cursor:pointer}
+button.l{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor;min-height:44px;padding:4px 16px}.yel button{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+.h{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center}.h>div:first-child{display:grid;gap:22px;justify-items:start}
+.ph{background:#e6f3ec;color:var(--ink);border:9px solid #2a0d10;border-radius:30px;padding:18px 14px;max-width:330px;width:100%;margin:auto;display:grid;gap:12px;font-size:16px;line-height:1.4}
+.ph div{background:#fff;border-radius:4px 14px 14px;padding:12px;margin-right:22px;white-space:pre-line}.ph div.o{background:#c9f0cf;border-radius:14px 4px 14px 14px;margin:0 0 0 22px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 48px;padding-block:20px;border-top:2px solid var(--ink)}
+.pr p:last-child{color:var(--jade);font-weight:600}.pr p{align-self:center}.pr h3{grid-column:1/-1}
+.c{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
+label{display:grid;margin-bottom:16px;font-weight:600}label span{display:flex;justify-content:space-between;gap:12px}input{width:100%;height:44px;accent-color:var(--yel)}
+.n{font:clamp(44px,7vw,80px)/1.05 Mukta;font-weight:800;color:var(--yel);font-variant-numeric:tabular-nums}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}.s{font-size:15px;margin-top:22px}
+ul{margin:0;padding-left:22px}li{margin-bottom:8px}
+#v{position:fixed;inset:0;background:#fff;display:grid;grid-template-rows:auto 1fr;z-index:9}#v>div{background:var(--ink);color:#fff;padding:6px 12px}#v iframe{border:0;width:100%;height:100%}[hidden]{display:none!important}
+.st{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.st li{border-top:8px solid var(--red);padding-top:12px}.w{background:#fff;border-radius:10px;padding:22px}
+@media(max-width:760px){.st{grid-template-columns:minmax(0,1fr)}.h,.c,.g,.pr{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><div id="m"></div><div id="v" hidden><div><button class="l" id="bk"></button></div></div>
+<script>
+{
+const SITE=/*SITE*/null;
+const T={en:{lang:"हिंदी में पढ़ें",h:"Let customers order, book and plan parties with you directly",sub:"A website for Hong Kong Restaurant & Bar, Jagat Farm. It is already built. Try it before you decide.",see:"Open your website",back:"Back to the proposal",
+chat:["New order from the website\n\n2 x Chicken Hakka Noodles\n1 x Prawns Thai Red Curry\n\nTotal: ₹1,000\nType: Pickup","Got it. Ready in 30 minutes."],cap:"Example of an order arriving on your WhatsApp",
+ph:"What customers find online today, and what changes",
+p:[["They do not know which number to call","Three different phone numbers appear across District, magicpin and VenueLook.","One Call button on every phone, with the number you choose."],
+["They are not sure when you close","magicpin says 10 PM. VenueLook says 11 PM.","Your correct hours, with a live “Open now” line."],
+["Your menu is hard to read on a phone","On District it is 21 pages of photos that nobody can search.","A menu they can search, filter to veg and order from."],
+["Party customers go through a portal","Your 50 to 150 guest party space is listed on VenueLook among other venues.","A party form that sends date, guests and occasion straight to you."],
+["Regular customers still order through apps","The app takes its cut even when the customer already knows you.","They order from you on WhatsApp, with no commission on that order."]],
+dh:"How a customer books a table with a deposit",ds:[["Chooses","Guests, day and time"],["Adds details","Name and mobile number"],["Pays a small deposit","For example ₹200 by UPI, taken off the bill"],["Sends it to you","The booking and its number reach your WhatsApp, and you confirm"]],
+dw:"Two ways to receive the deposit",do:[["Your own UPI ID","The money goes straight to your bank account, with no gateway fee. You check your UPI app and then confirm the table. Best way to start."],["Payment gateway","Customers can also pay by card. Razorpay lists a 2% fee plus GST, about ₹4.72 on ₹200. It needs your business documents. Automatic confirmation can be added on top."]],dn:"A customer who has paid something has a reason to turn up or call you. You decide the amount and the refund rule. Fee as published by Razorpay in November 2026.",
+ch:"What app commission costs you",c:["App orders a day","Average order","Commission","Orders that move to your website"],c1:"a month could stay with you",c2:"At these figures, commission is about {x} a month.",
+cn:"These are starting figures. Move the sliders to your own. A Ghaziabad restaurant owner told ETV Bharat in January 2026 that Zomato takes 30%; your rate is on your statement. If you deliver website orders yourself, subtract your delivery cost.",
+wh:"Questions you may have",q:[["I am already on Zomato and Swiggy","Keep them. They bring new customers. The website is for people who already know you, so repeat orders come direct."],["I do not have time to run a website","There is nothing to log in to. Orders, bookings and party enquiries arrive as WhatsApp messages."],["What if my prices change?","All dishes and prices sit in one simple list. Changing one takes a few minutes."],["Will it bring more customers?","Nobody can honestly promise a number. What it does is give people a clear menu, the right phone number and a quick way to order. Count the WhatsApp messages in the first month and judge it on that."]],
+gh:"What you get",g:["Full menu with search and veg filter","Ordering for pickup, delivery or at the table","Table booking with a deposit","Party enquiry form","Call and directions buttons","Works on phones and computers"],nh:"What I need from you to go live",nn:["The right phone and WhatsApp number","Your opening hours","Business UPI ID, deposit amount and refund rule","Your current menu and prices","8 to 10 photos of food and the restaurant","The website name you want"],
+end:"Place a test order now and see how it reaches WhatsApp",src:"Listings checked on 25 December 2026: District, magicpin and VenueLook. No website of your own came up in the search."},
+hi:{lang:"Read in English",h:"ग्राहक सीधे आपसे ऑर्डर, टेबल और पार्टी बुक करें",sub:"हांगकांग रेस्टोरेंट एंड बार, जगत फार्म की वेबसाइट तैयार है। फैसला लेने से पहले इसे चलाकर देखिए।",see:"अपनी वेबसाइट खोलें",back:"प्रस्ताव पर वापस जाएं",
+chat:["New order from the website\n\n2 x Chicken Hakka Noodles\n1 x Prawns Thai Red Curry\n\nTotal: ₹1,000\nType: Pickup","ठीक है, 30 मिनट में तैयार।"],cap:"आपके WhatsApp पर ऑर्डर ऐसे आएगा (उदाहरण)",
+ph:"आज ग्राहक को ऑनलाइन क्या मिलता है, और क्या बदलेगा",
+p:[["ग्राहक को पता नहीं कि किस नंबर पर फोन करे","District, magicpin और VenueLook पर तीन अलग-अलग नंबर हैं।","हर फोन पर एक कॉल बटन, आपके चुने हुए नंबर के साथ।"],
+["बंद होने का समय साफ नहीं है","magicpin पर रात 10 बजे लिखा है, VenueLook पर रात 11 बजे।","सही समय, और साथ में “अभी खुला है” की जानकारी।"],
+["फोन पर मेन्यू पढ़ना मुश्किल है","District पर मेन्यू 21 पन्नों की फोटो है, जिसमें कुछ खोजा नहीं जा सकता।","ऐसा मेन्यू जिसमें खोजें, सिर्फ वेज देखें और वहीं से ऑर्डर करें।"],
+["पार्टी के ग्राहक पोर्टल से आते हैं","आपकी 50 से 150 मेहमानों की जगह VenueLook पर दूसरी जगहों के बीच दिखती है।","पार्टी फॉर्म से तारीख, मेहमान और मौका सीधे आपके पास।"],
+["पुराने ग्राहक भी ऐप से ऑर्डर करते हैं","ग्राहक आपको पहले से जानता हो, तब भी ऐप अपना हिस्सा लेता है।","वे WhatsApp पर सीधे ऑर्डर करें, उस ऑर्डर पर कोई कमीशन नहीं।"]],
+dh:"ग्राहक एडवांस देकर टेबल कैसे बुक करता है",ds:[["समय चुनता है","मेहमान, दिन और समय"],["जानकारी भरता है","नाम और मोबाइल नंबर"],["छोटा एडवांस देता है","जैसे UPI से ₹200, जो बिल में कम हो जाते हैं"],["आपको भेजता है","बुकिंग और उसका नंबर WhatsApp पर आता है, आप पक्का करते हैं"]],
+dw:"एडवांस लेने के दो तरीके",do:[["आपकी अपनी UPI ID","पैसा सीधे आपके बैंक खाते में आता है, गेटवे की कोई फीस नहीं। आप UPI ऐप में देखकर टेबल पक्की करते हैं। शुरुआत के लिए सबसे अच्छा।"],["पेमेंट गेटवे","ग्राहक कार्ड से भी दे सकते हैं। Razorpay की फीस 2% और GST है, यानी ₹200 पर करीब ₹4.72। इसके लिए बिजनेस के कागज चाहिए। अपने आप पक्की होने वाली बुकिंग बाद में जोड़ी जा सकती है।"]],dn:"जिसने कुछ पैसे दिए हैं, उसके पास आने या फोन करने की वजह होती है। रकम और रिफंड का नियम आप तय करते हैं। Razorpay की फीस नवंबर 2026 की जानकारी के अनुसार।",
+ch:"ऐप का कमीशन आपको कितना पड़ता है",c:["रोज के ऐप ऑर्डर","औसत ऑर्डर","कमीशन","वेबसाइट पर आने वाले ऑर्डर"],c1:"हर महीने आपके पास बच सकते हैं",c2:"इन आंकड़ों पर महीने का कमीशन करीब {x} है।",
+cn:"ये शुरुआती आंकड़े हैं। स्लाइडर से अपने आंकड़े भरिए। गाजियाबाद के एक रेस्टोरेंट मालिक ने जनवरी 2026 में ETV Bharat को बताया कि Zomato 30% लेता है; आपकी दर आपके स्टेटमेंट में लिखी है। वेबसाइट के ऑर्डर खुद डिलीवर करें तो डिलीवरी का खर्च घटा लें।",
+wh:"आपके मन के सवाल",q:[["मैं पहले से Zomato और Swiggy पर हूं","उन्हें चालू रखिए, वे नए ग्राहक लाते हैं। वेबसाइट उनके लिए है जो आपको जानते हैं, ताकि अगला ऑर्डर सीधे आए।"],["वेबसाइट चलाने का समय नहीं है","कहीं लॉगिन नहीं करना है। ऑर्डर, बुकिंग और पार्टी की पूछताछ WhatsApp पर आती है।"],["दाम बदल गए तो?","सारे व्यंजन और दाम एक ही सूची में हैं। बदलने में कुछ मिनट लगते हैं।"],["क्या इससे ग्राहक बढ़ेंगे?","ईमानदारी से कोई पक्का आंकड़ा नहीं दे सकता। वेबसाइट साफ मेन्यू, सही नंबर और ऑर्डर का आसान तरीका देती है। पहले महीने के WhatsApp मैसेज गिनिए और उसी से तय कीजिए।"]],
+gh:"आपको क्या मिलेगा",g:["पूरा मेन्यू, खोज और वेज फिल्टर के साथ","पिकअप, डिलीवरी या टेबल पर ऑर्डर","एडवांस के साथ टेबल बुकिंग","पार्टी पूछताछ फॉर्म","कॉल और रास्ता देखने के बटन","फोन और कंप्यूटर दोनों पर चलती है"],nh:"शुरू करने के लिए आपसे क्या चाहिए",nn:["सही फोन और WhatsApp नंबर","खुलने और बंद होने का समय","बिजनेस UPI ID, एडवांस की रकम और रिफंड का नियम","आज का मेन्यू और दाम","खाने और रेस्टोरेंट की 8 से 10 फोटो","वेबसाइट का नाम जो आप चाहें"],
+end:"अभी एक टेस्ट ऑर्डर करके देखिए कि वह WhatsApp पर कैसे पहुंचता है",src:"लिस्टिंग 25 दिसंबर 2026 को देखी गईं: District, magicpin और VenueLook। खोज में आपकी अपनी कोई वेबसाइट नहीं मिली।"}};
+const $=i=>document.getElementById(i),rs=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+let L="en",V=[10,550,30,30];const R=[[1,100,1],[150,2000,50],[10,40,1],[5,100,5]];const f=(i,v)=>i==1?rs(v):i>1?v+"%":v;
+function calc(){const all=V[0]*V[1]*V[2]/100*30;$("save").textContent=rs(all*V[3]/100);$("now").textContent=T[L].c2.replace("{x}",rs(all));V.forEach((v,i)=>$("o"+i).textContent=f(i,v))}
+function draw(){const t=T[L];document.documentElement.lang=L;$("bk").textContent=t.back;
+$("m").innerHTML=`<section class="b red"><div class="top"><b>Hong Kong, Jagat Farm</b><button class="l" id="lg">${t.lang}</button></div><div class="h"><div><h1>${t.h}</h1><p>${t.sub}</p><button data-see>${t.see}</button></div><figure style="margin:0"><div class="ph"><div>${t.chat[0]}</div><div class="o">${t.chat[1]}</div></div><figcaption style="text-align:center;font-size:15px;margin-top:10px">${t.cap}</figcaption></figure></div></section>
+<section class="b"><h2>${t.ph}</h2>${t.p.map(p=>`<div class="pr"><h3>${p[0]}</h3><p>${p[1]}</p><p>${p[2]}</p></div>`).join("")}<p class="s">${t.src}</p></section>
+<section class="b yel"><h2>${t.dh}</h2><ol class="st">${t.ds.map(x=>`<li><h3>${x[0]}</h3><p>${x[1]}</p></li>`).join("")}</ol><h3 style="font-size:24px;margin:34px 0 14px">${t.dw}</h3><div class="g">${t.do.map(x=>`<div class="w"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("")}</div><p class="s">${t.dn}</p></section>
+<section class="b jade"><h2>${t.ch}</h2><div class="c"><div>${t.c.map((c,i)=>`<label><span>${c}<output id="o${i}"></output></span><input type="range" id="r${i}" min="${R[i][0]}" max="${R[i][1]}" step="${R[i][2]}" value="${V[i]}"></label>`).join("")}</div><div><p class="n" id="save"></p><p><b>${t.c1}</b></p><p id="now"></p></div></div><p class="s">${t.cn}</p></section>
+<section class="b"><h2>${t.wh}</h2><div class="g">${t.q.map(q=>`<div><h3>${q[0]}</h3><p>${q[1]}</p></div>`).join("")}</div></section>
+<section class="b" style="background:#dff0e8"><div class="g"><div><h2>${t.gh}</h2><ul>${t.g.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h2>${t.nh}</h2><ul>${t.nn.map(x=>`<li>${x}</li>`).join("")}</ul></div></div></section>
+<section class="b red"><h2>${t.end}</h2><button data-see>${t.see}</button></section>`;calc()}
+document.oninput=e=>{if(/^r\d$/.test(e.target.id)){V[+e.target.id[1]]=+e.target.value;calc()}};
+function site(on){$("v").hidden=!on;document.body.style.overflow=on?"hidden":"";if(on&&!$("v").querySelector("iframe")){const f=document.createElement("iframe");f.title="Hong Kong website";f.srcdoc=SITE;$("v").append(f)}}
+document.onclick=e=>{if(e.target.id=="lg"){L=L=="en"?"hi":"en";draw();$("lg").focus()}
+if(e.target.closest("[data-see]")){history.pushState({s:1},"");site(true)}if(e.target.id=="bk")history.back()};
+onpopstate=()=>site(false);
+draw();
+}
+</script></body></html>
