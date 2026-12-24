@@ -2,9 +2,10 @@
 
 A static website: menu, WhatsApp ordering, table booking with a UPI deposit, and party enquiries. There is no server or database.
 
-- `docs/index.html`: the finished website. This is the only folder to host.
+- `index.html` and `docs/index.html`: the finished website, the same page twice, so GitHub Pages works from either `/ (root)` or `/docs`.
+- `_config.yml`: keeps the proposal and source files off the live site when it is served from `/ (root)`.
 - `proposal/show-owner.html`: the pitch for the owner, in English and Hindi. Do not host it.
-- `src/`: the files to edit. `build.py` turns them into the two files above.
+- `src/`: the files to edit. `build.py` rebuilds the website and the pitch.
 
 ## Change prices or details
 

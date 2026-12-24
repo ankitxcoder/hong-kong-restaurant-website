@@ -1,0 +1,2 @@
+# Files GitHub Pages should not publish
+exclude: [proposal, src, docs, build.py, README.md]
